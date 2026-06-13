@@ -119,13 +119,19 @@ All 7 charts will be saved automatically as PNG files in the same folder.
 
 ---
 
+## 📈 Results
+
+The analysis successfully identified unemployment trends before and during the Covid-19 pandemic. Visualizations and statistical testing confirmed a significant increase in unemployment rates during the pandemic period, with urban regions experiencing a stronger impact than rural regions.
+
+---
+
 ## 🙋 Author
 
 MANIKANDAN D
 Data Science Intern — CodeAlpha
-📧 manikandan030627@gmail.com
-🔗 www.linkedin.com/in/manikandand06
-🐙 https://github.com/Manikandan-D06
+📧 Email: manikandan030627@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/manikandand06
+🐙 GitHub: https://github.com/Manikandan-D06
 
 ---
 
